@@ -78,6 +78,16 @@ public class PedidoControllerTest {
             .andExpect(MockMvcResultMatchers.status().is(Response.SC_OK));
     }
 
+    /***DESAFIO - Teste de unidade: ...É essencial que você crie o teste de unidade desse método."*/
+    /*Solução criar teste unitario do metodo listar pedidos agrupados por forma de pagamento.*/
+    @Test
+    public void listarTotalPedidosPagamento() throws Exception {
+        URI uri = new URI("/pedidos/listar-pedidos-pagamento");
+
+        mockMvc.perform(MockMvcRequestBuilders.get(uri))
+                .andExpect(MockMvcResultMatchers.status().is(Response.SC_OK));
+    }
+
     @Test
     public void deletarPedido() throws Exception {
         //vamos deletar o pedido de id 1

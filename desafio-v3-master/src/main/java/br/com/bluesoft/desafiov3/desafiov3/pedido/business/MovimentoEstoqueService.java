@@ -18,13 +18,22 @@ public class MovimentoEstoqueService {
         this.movimentoEstoqueRepository = movimentoEstoqueRepository;
     }
 
+    /***DESAFIO - Melhorias: Um desenvolvedor mais sênior comentou que existe uma forma mais fácil de saber a quantidade movimentada..."*/
+    /*Solução mais concisa e expressiva foi usar o método strem.*/
     @Transactional
     public void movimentarEstoquePedido(final Pedido pedido, boolean simularFalha) throws EstoqueVazioException {
         double quantidadeMovimentada = 0;
 
+        //Mantive somente para analize
+        double quantidadeMovimentadaAntiga = 0;
         for (ItemPedido item : pedido.getItens()) {
-            quantidadeMovimentada = quantidadeMovimentada + item.getQuantidade();
+            quantidadeMovimentadaAntiga = quantidadeMovimentadaAntiga + item.getQuantidade();
+            System.out.println("Forma original retornou: " + quantidadeMovimentadaAntiga);
         }
+        // --
+
+        quantidadeMovimentada = pedido.getItens().stream().mapToDouble(ItemPedido::getQuantidade).sum();
+        System.out.println("Forma nova retornou: " + quantidadeMovimentada);
 
         MovimentoEstoque movimentoEstoque = new MovimentoEstoque();
         movimentoEstoque.setPedidoId(pedido.getId());

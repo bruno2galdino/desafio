@@ -14,35 +14,35 @@ Ele te mandou um e-mail com o seguinte texto:
 
 **Bugs**:
 
-1) O DBA está reportando que os itens do pedido de compras estão sendo criados no banco com a coluna de pedido_id null. Precisamos resolver.
+### 1) O DBA está reportando que os itens do pedido de compras estão sendo criados no banco com a coluna de pedido_id null. Precisamos resolver.
 
-2) Cliente está reclamando que não consegue excluir pedido. Devemos corrigir, porque o cliente pode remover um pedido.
+### 2) Cliente está reclamando que não consegue excluir pedido. Devemos corrigir, porque o cliente pode remover um pedido.
 
-3) Quando buscamos todos os pedidos, muitas querys estão sendo executadas no banco de produção. 
-   Ao rodar o teste "PedidoControllerTest.listarTodosOsPedidos" 7 queries são executadas, sendo que temos somente 6 pedidos no nosso script de inserts.
-Precisamos corrigir este problema ao buscar todos os pedidos, mas se possível, não afetarmos a boa perfomance de busca de somente um pedido.
-Se não tiver jeito, vamos priorizar corrigir esta questão de muitas querys!
-	(Hoje em dia quando buscamos somente um pedido, não vem os itens, o que é bom, porque não precisamos dos itens sempre que buscarmos um único pedido).
+### 3) Quando buscamos todos os pedidos, muitas querys estão sendo executadas no banco de produção. 
+###   Ao rodar o teste "PedidoControllerTest.listarTodosOsPedidos" 7 queries são executadas, sendo que temos somente 6 pedidos no nosso script de inserts.
+### Precisamos corrigir este problema ao buscar todos os pedidos, mas se possível, não afetarmos a boa perfomance de busca de somente um pedido.
+### Se não tiver jeito, vamos priorizar corrigir esta questão de muitas querys!
+###	(Hoje em dia quando buscamos somente um pedido, não vem os itens, o que é bom, porque não precisamos dos itens sempre que buscarmos um único pedido).
 
-4) De vez em quando, por algum motivo de integração, estamos criando um pedido sem movimentar o estoque! Isso não pode acontecer. Caso dê algum problema na hora de movimentar o estoque não devemos criar o pedido!
-	Obs: Por favor, sem apagar o código que simula a falha ou fazer algo como (  if(!simularFalha) movimentoEstoqueService.movimentarEstoquePedido }. Finja que este boolean não existe. Você não pode mudar a ordem de execução interna do método para resolver o problema, ou "pular" o erro.
-	Para simular este problema basta no json de pedido colocar o atributo simularFalha como true
+### 4) De vez em quando, por algum motivo de integração, estamos criando um pedido sem movimentar o estoque! Isso não pode acontecer. Caso dê algum problema na hora de movimentar o estoque não devemos criar o pedido!
+###	Obs: Por favor, sem apagar o código que simula a falha ou fazer algo como (  if(!simularFalha) movimentoEstoqueService.movimentarEstoquePedido }. Finja que este boolean não existe. Você não pode mudar a ordem de execução interna do método para resolver o problema, ou "pular" o erro.
+###	Para simular este problema basta no json de pedido colocar o atributo simularFalha como true
 
 **Melhoria pedida pelo analista**:
 
-Não devemos criar um pedido com mais de 50 itens. Não cabe no caminhão! Por favor, limitar um pedido para no máximo 50 itens.
+### Não devemos criar um pedido com mais de 50 itens. Não cabe no caminhão! Por favor, limitar um pedido para no máximo 50 itens.
 
 **Melhorias no código**:
 
-1) Um desenvolvedor mais sênior comentou que existe uma forma mais fácil de saber a quantidade movimentada, na classe MovimentoEstoqueService utilizando o java 8. Se souber, me ajuda.
+### 1) Um desenvolvedor mais sênior comentou que existe uma forma mais fácil de saber a quantidade movimentada, na classe MovimentoEstoqueService utilizando o java 8. Se souber, me ajuda.
 
-2) Por favor, revise as classes Pedido, PedidoController e PedidoService e me dê sugestões de melhoria, mas se quiser já implementar fique a vontade.
+### 2) Por favor, revise as classes Pedido, PedidoController e PedidoService e me dê sugestões de melhoria, mas se quiser já implementar fique a vontade.
 
-3) Um desenvolvedor mais sênior revisou o nosso código e disse que a classe Pedido não está encapsulando corretamente os itens. Não entendi o que ele quis dizer com isso. Se entender, corrigir por favor =D
+### 3) Um desenvolvedor mais sênior revisou o nosso código e disse que a classe Pedido não está encapsulando corretamente os itens. Não entendi o que ele quis dizer com isso. Se entender, corrigir por favor =D
 
 **Teste de unidade**:
 
-1) Criar o corpo do método "agruparPedidoPorFormaDePagamento" do PedidoService e seu respectivo teste de unidade. **É essencial que você crie o teste de unidade desse método.** 
+### 1) Criar o corpo do método "agruparPedidoPorFormaDePagamento" do PedidoService e seu respectivo teste de unidade. **É essencial que você crie o teste de unidade desse método.** 
 
 ## Para testar o projeto ##
 Ao subir o projeto a url do mesmo fica em: localhost:8080/pedidos
