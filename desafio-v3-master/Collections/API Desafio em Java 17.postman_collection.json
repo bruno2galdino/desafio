@@ -1,0 +1,859 @@
+{
+	"info": {
+		"_postman_id": "fee627fa-cb1d-4e9a-94a3-004c42c33dcd",
+		"name": "API Desafio em Java 17",
+		"description": "Desafio melhorias PedidoController\n\nContact Support:\n Name: Bruno Galdino\n Email: bruno2galdino@gmail.com",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "16692727"
+	},
+	"item": [
+		{
+			"name": "pedidos",
+			"item": [
+				{
+					"name": "Retorna o total de pedidos por forma de pagamento",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Accept",
+								"value": "*/*"
+							}
+						],
+						"url": {
+							"raw": "{{baseUrl}}/pedidos/listar-pedidos-pagamento",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"pedidos",
+								"listar-pedidos-pagamento"
+							]
+						}
+					},
+					"response": [
+						{
+							"name": "OK",
+							"originalRequest": {
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "{{baseUrl}}/pedidos/listar-pedidos-pagamento",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"pedidos",
+										"listar-pedidos-pagamento"
+									]
+								}
+							},
+							"status": "OK",
+							"code": 200,
+							"_postman_previewlanguage": "json",
+							"header": [
+								{
+									"key": "Content-Type",
+									"value": "*/*"
+								}
+							],
+							"cookie": [],
+							"body": "{\n  \"deserunt10\": -59514616,\n  \"anim6\": 3466944,\n  \"mollit74\": -44273139\n}"
+						},
+						{
+							"name": "Unauthorized",
+							"originalRequest": {
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "{{baseUrl}}/pedidos/listar-pedidos-pagamento",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"pedidos",
+										"listar-pedidos-pagamento"
+									]
+								}
+							},
+							"status": "Unauthorized",
+							"code": 401,
+							"_postman_previewlanguage": "text",
+							"header": [
+								{
+									"key": "Content-Type",
+									"value": "text/plain"
+								}
+							],
+							"cookie": [],
+							"body": ""
+						},
+						{
+							"name": "Forbidden",
+							"originalRequest": {
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "{{baseUrl}}/pedidos/listar-pedidos-pagamento",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"pedidos",
+										"listar-pedidos-pagamento"
+									]
+								}
+							},
+							"status": "Forbidden",
+							"code": 403,
+							"_postman_previewlanguage": "text",
+							"header": [
+								{
+									"key": "Content-Type",
+									"value": "text/plain"
+								}
+							],
+							"cookie": [],
+							"body": ""
+						},
+						{
+							"name": "Not Found",
+							"originalRequest": {
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "{{baseUrl}}/pedidos/listar-pedidos-pagamento",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"pedidos",
+										"listar-pedidos-pagamento"
+									]
+								}
+							},
+							"status": "Not Found",
+							"code": 404,
+							"_postman_previewlanguage": "text",
+							"header": [
+								{
+									"key": "Content-Type",
+									"value": "text/plain"
+								}
+							],
+							"cookie": [],
+							"body": ""
+						}
+					]
+				},
+				{
+					"name": "Retorna todos os pedidos",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Accept",
+								"value": "*/*"
+							}
+						],
+						"url": {
+							"raw": "{{baseUrl}}/pedidos/listar-todos-pedidos",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"pedidos",
+								"listar-todos-pedidos"
+							]
+						}
+					},
+					"response": [
+						{
+							"name": "OK",
+							"originalRequest": {
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "{{baseUrl}}/pedidos/listar-todos-pedidos",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"pedidos",
+										"listar-todos-pedidos"
+									]
+								}
+							},
+							"status": "OK",
+							"code": 200,
+							"_postman_previewlanguage": "json",
+							"header": [
+								{
+									"key": "Content-Type",
+									"value": "*/*"
+								}
+							],
+							"cookie": [],
+							"body": "[\n  {\n    \"formaPagamento\": \"CHEQUE\",\n    \"id\": -79496656,\n    \"itens\": [\n      {\n        \"descricaoProduto\": \"dolor ex\",\n        \"id\": -34120797,\n        \"pedidoId\": 70604469,\n        \"quantidade\": -39682919.64625559\n      },\n      {\n        \"descricaoProduto\": \"Lorem irure\",\n        \"id\": -87131203,\n        \"pedidoId\": 33328715,\n        \"quantidade\": 85213312.96807986\n      }\n    ],\n    \"retiradaNaLoja\": true\n  },\n  {\n    \"formaPagamento\": \"DEBITO\",\n    \"id\": 19477513,\n    \"itens\": [\n      {\n        \"descricaoProduto\": \"tempor aute qui\",\n        \"id\": -93626964,\n        \"pedidoId\": 63096626,\n        \"quantidade\": 47586664.358448654\n      },\n      {\n        \"descricaoProduto\": \"ullamco dolor Excepteur sed\",\n        \"id\": -71570344,\n        \"pedidoId\": 1044109,\n        \"quantidade\": 80503306.04733965\n      }\n    ],\n    \"retiradaNaLoja\": true\n  }\n]"
+						},
+						{
+							"name": "Unauthorized",
+							"originalRequest": {
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "{{baseUrl}}/pedidos/listar-todos-pedidos",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"pedidos",
+										"listar-todos-pedidos"
+									]
+								}
+							},
+							"status": "Unauthorized",
+							"code": 401,
+							"_postman_previewlanguage": "text",
+							"header": [
+								{
+									"key": "Content-Type",
+									"value": "text/plain"
+								}
+							],
+							"cookie": [],
+							"body": ""
+						},
+						{
+							"name": "Forbidden",
+							"originalRequest": {
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "{{baseUrl}}/pedidos/listar-todos-pedidos",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"pedidos",
+										"listar-todos-pedidos"
+									]
+								}
+							},
+							"status": "Forbidden",
+							"code": 403,
+							"_postman_previewlanguage": "text",
+							"header": [
+								{
+									"key": "Content-Type",
+									"value": "text/plain"
+								}
+							],
+							"cookie": [],
+							"body": ""
+						},
+						{
+							"name": "Not Found",
+							"originalRequest": {
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "{{baseUrl}}/pedidos/listar-todos-pedidos",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"pedidos",
+										"listar-todos-pedidos"
+									]
+								}
+							},
+							"status": "Not Found",
+							"code": 404,
+							"_postman_previewlanguage": "text",
+							"header": [
+								{
+									"key": "Content-Type",
+									"value": "text/plain"
+								}
+							],
+							"cookie": [],
+							"body": ""
+						}
+					]
+				},
+				{
+					"name": "Cria novo Pedido",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							},
+							{
+								"key": "Accept",
+								"value": "*/*"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n  \"formaPagamento\": \"CREDITO\",\n  \"itens\": [\n    {\n      \"descricaoProduto\": \"Ut ut occaecat nisi\",\n      \"quantidade\": -56340608.072610185\n    },\n    {\n      \"descricaoProduto\": \"cillum proident\",\n      \"quantidade\": -1704790.9786374867\n    }\n  ],\n  \"retiradaNaLoja\": true,\n  \"simularFalha\": false\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{baseUrl}}/pedidos/novo-pedido",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"pedidos",
+								"novo-pedido"
+							]
+						}
+					},
+					"response": [
+						{
+							"name": "OK",
+							"originalRequest": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\n  \"formaPagamento\": \"DEBITO\",\n  \"itens\": [\n    {\n      \"descricaoProduto\": \"esse officia veniam\",\n      \"quantidade\": 3426577.799475223\n    },\n    {\n      \"descricaoProduto\": \"dolore occaecat est labore officia\",\n      \"quantidade\": -94591167.38585949\n    }\n  ],\n  \"retiradaNaLoja\": true,\n  \"simularFalha\": true\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{baseUrl}}/pedidos/novo-pedido",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"pedidos",
+										"novo-pedido"
+									]
+								}
+							},
+							"status": "OK",
+							"code": 200,
+							"_postman_previewlanguage": "json",
+							"header": [
+								{
+									"key": "Content-Type",
+									"value": "*/*"
+								}
+							],
+							"cookie": [],
+							"body": "{\n  \"formaPagamento\": \"CREDITO\",\n  \"id\": 70034687,\n  \"itens\": [\n    {\n      \"descricaoProduto\": \"dolore\",\n      \"id\": 67837511,\n      \"pedidoId\": 14964418,\n      \"quantidade\": 66116230.80500522\n    },\n    {\n      \"descricaoProduto\": \"proident laboris\",\n      \"id\": -43176322,\n      \"pedidoId\": -3243457,\n      \"quantidade\": 91706935.58717212\n    }\n  ],\n  \"retiradaNaLoja\": false\n}"
+						},
+						{
+							"name": "Created",
+							"originalRequest": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\n  \"formaPagamento\": \"DEBITO\",\n  \"itens\": [\n    {\n      \"descricaoProduto\": \"esse officia veniam\",\n      \"quantidade\": 3426577.799475223\n    },\n    {\n      \"descricaoProduto\": \"dolore occaecat est labore officia\",\n      \"quantidade\": -94591167.38585949\n    }\n  ],\n  \"retiradaNaLoja\": true,\n  \"simularFalha\": true\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{baseUrl}}/pedidos/novo-pedido",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"pedidos",
+										"novo-pedido"
+									]
+								}
+							},
+							"status": "Created",
+							"code": 201,
+							"_postman_previewlanguage": "text",
+							"header": [
+								{
+									"key": "Content-Type",
+									"value": "text/plain"
+								}
+							],
+							"cookie": [],
+							"body": ""
+						},
+						{
+							"name": "Unauthorized",
+							"originalRequest": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\n  \"formaPagamento\": \"DEBITO\",\n  \"itens\": [\n    {\n      \"descricaoProduto\": \"esse officia veniam\",\n      \"quantidade\": 3426577.799475223\n    },\n    {\n      \"descricaoProduto\": \"dolore occaecat est labore officia\",\n      \"quantidade\": -94591167.38585949\n    }\n  ],\n  \"retiradaNaLoja\": true,\n  \"simularFalha\": true\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{baseUrl}}/pedidos/novo-pedido",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"pedidos",
+										"novo-pedido"
+									]
+								}
+							},
+							"status": "Unauthorized",
+							"code": 401,
+							"_postman_previewlanguage": "text",
+							"header": [
+								{
+									"key": "Content-Type",
+									"value": "text/plain"
+								}
+							],
+							"cookie": [],
+							"body": ""
+						},
+						{
+							"name": "Forbidden",
+							"originalRequest": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\n  \"formaPagamento\": \"DEBITO\",\n  \"itens\": [\n    {\n      \"descricaoProduto\": \"esse officia veniam\",\n      \"quantidade\": 3426577.799475223\n    },\n    {\n      \"descricaoProduto\": \"dolore occaecat est labore officia\",\n      \"quantidade\": -94591167.38585949\n    }\n  ],\n  \"retiradaNaLoja\": true,\n  \"simularFalha\": true\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{baseUrl}}/pedidos/novo-pedido",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"pedidos",
+										"novo-pedido"
+									]
+								}
+							},
+							"status": "Forbidden",
+							"code": 403,
+							"_postman_previewlanguage": "text",
+							"header": [
+								{
+									"key": "Content-Type",
+									"value": "text/plain"
+								}
+							],
+							"cookie": [],
+							"body": ""
+						},
+						{
+							"name": "Not Found",
+							"originalRequest": {
+								"method": "POST",
+								"header": [],
+								"body": {
+									"mode": "raw",
+									"raw": "{\n  \"formaPagamento\": \"DEBITO\",\n  \"itens\": [\n    {\n      \"descricaoProduto\": \"esse officia veniam\",\n      \"quantidade\": 3426577.799475223\n    },\n    {\n      \"descricaoProduto\": \"dolore occaecat est labore officia\",\n      \"quantidade\": -94591167.38585949\n    }\n  ],\n  \"retiradaNaLoja\": true,\n  \"simularFalha\": true\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{baseUrl}}/pedidos/novo-pedido",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"pedidos",
+										"novo-pedido"
+									]
+								}
+							},
+							"status": "Not Found",
+							"code": 404,
+							"_postman_previewlanguage": "text",
+							"header": [
+								{
+									"key": "Content-Type",
+									"value": "text/plain"
+								}
+							],
+							"cookie": [],
+							"body": ""
+						}
+					]
+				},
+				{
+					"name": "Retorna Pedido pedido por ID",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Accept",
+								"value": "*/*"
+							}
+						],
+						"url": {
+							"raw": "{{baseUrl}}/pedidos/obterPedidoPorId/:pedidoId",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"pedidos",
+								"obterPedidoPorId",
+								":pedidoId"
+							],
+							"variable": [
+								{
+									"key": "pedidoId",
+									"value": "-97866106",
+									"description": "(Required) pedidoId"
+								}
+							]
+						}
+					},
+					"response": [
+						{
+							"name": "OK",
+							"originalRequest": {
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "{{baseUrl}}/pedidos/obterPedidoPorId/:pedidoId",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"pedidos",
+										"obterPedidoPorId",
+										":pedidoId"
+									],
+									"variable": [
+										{
+											"key": "pedidoId",
+											"value": "-97866106",
+											"description": "(Required) pedidoId"
+										}
+									]
+								}
+							},
+							"status": "OK",
+							"code": 200,
+							"_postman_previewlanguage": "json",
+							"header": [
+								{
+									"key": "Content-Type",
+									"value": "*/*"
+								}
+							],
+							"cookie": [],
+							"body": "{}"
+						},
+						{
+							"name": "Unauthorized",
+							"originalRequest": {
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "{{baseUrl}}/pedidos/obterPedidoPorId/:pedidoId",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"pedidos",
+										"obterPedidoPorId",
+										":pedidoId"
+									],
+									"variable": [
+										{
+											"key": "pedidoId",
+											"value": "-97866106",
+											"description": "(Required) pedidoId"
+										}
+									]
+								}
+							},
+							"status": "Unauthorized",
+							"code": 401,
+							"_postman_previewlanguage": "text",
+							"header": [
+								{
+									"key": "Content-Type",
+									"value": "text/plain"
+								}
+							],
+							"cookie": [],
+							"body": ""
+						},
+						{
+							"name": "Forbidden",
+							"originalRequest": {
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "{{baseUrl}}/pedidos/obterPedidoPorId/:pedidoId",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"pedidos",
+										"obterPedidoPorId",
+										":pedidoId"
+									],
+									"variable": [
+										{
+											"key": "pedidoId",
+											"value": "-97866106",
+											"description": "(Required) pedidoId"
+										}
+									]
+								}
+							},
+							"status": "Forbidden",
+							"code": 403,
+							"_postman_previewlanguage": "text",
+							"header": [
+								{
+									"key": "Content-Type",
+									"value": "text/plain"
+								}
+							],
+							"cookie": [],
+							"body": ""
+						},
+						{
+							"name": "Not Found",
+							"originalRequest": {
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "{{baseUrl}}/pedidos/obterPedidoPorId/:pedidoId",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"pedidos",
+										"obterPedidoPorId",
+										":pedidoId"
+									],
+									"variable": [
+										{
+											"key": "pedidoId",
+											"value": "-97866106",
+											"description": "(Required) pedidoId"
+										}
+									]
+								}
+							},
+							"status": "Not Found",
+							"code": 404,
+							"_postman_previewlanguage": "text",
+							"header": [
+								{
+									"key": "Content-Type",
+									"value": "text/plain"
+								}
+							],
+							"cookie": [],
+							"body": ""
+						}
+					]
+				},
+				{
+					"name": "Deleta Pedido",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"url": {
+							"raw": "{{baseUrl}}/pedidos/:pedidoId",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"pedidos",
+								":pedidoId"
+							],
+							"variable": [
+								{
+									"key": "pedidoId",
+									"value": "-97866106",
+									"description": "(Required) pedidoId"
+								}
+							]
+						}
+					},
+					"response": [
+						{
+							"name": "OK",
+							"originalRequest": {
+								"method": "DELETE",
+								"header": [],
+								"url": {
+									"raw": "{{baseUrl}}/pedidos/:pedidoId",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"pedidos",
+										":pedidoId"
+									],
+									"variable": [
+										{
+											"key": "pedidoId",
+											"value": "-97866106",
+											"description": "(Required) pedidoId"
+										}
+									]
+								}
+							},
+							"status": "OK",
+							"code": 200,
+							"_postman_previewlanguage": "text",
+							"header": [
+								{
+									"key": "Content-Type",
+									"value": "text/plain"
+								}
+							],
+							"cookie": [],
+							"body": ""
+						},
+						{
+							"name": "No Content",
+							"originalRequest": {
+								"method": "DELETE",
+								"header": [],
+								"url": {
+									"raw": "{{baseUrl}}/pedidos/:pedidoId",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"pedidos",
+										":pedidoId"
+									],
+									"variable": [
+										{
+											"key": "pedidoId",
+											"value": "-97866106",
+											"description": "(Required) pedidoId"
+										}
+									]
+								}
+							},
+							"status": "No Content",
+							"code": 204,
+							"_postman_previewlanguage": "text",
+							"header": [
+								{
+									"key": "Content-Type",
+									"value": "text/plain"
+								}
+							],
+							"cookie": [],
+							"body": ""
+						},
+						{
+							"name": "Unauthorized",
+							"originalRequest": {
+								"method": "DELETE",
+								"header": [],
+								"url": {
+									"raw": "{{baseUrl}}/pedidos/:pedidoId",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"pedidos",
+										":pedidoId"
+									],
+									"variable": [
+										{
+											"key": "pedidoId",
+											"value": "-97866106",
+											"description": "(Required) pedidoId"
+										}
+									]
+								}
+							},
+							"status": "Unauthorized",
+							"code": 401,
+							"_postman_previewlanguage": "text",
+							"header": [
+								{
+									"key": "Content-Type",
+									"value": "text/plain"
+								}
+							],
+							"cookie": [],
+							"body": ""
+						},
+						{
+							"name": "Forbidden",
+							"originalRequest": {
+								"method": "DELETE",
+								"header": [],
+								"url": {
+									"raw": "{{baseUrl}}/pedidos/:pedidoId",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"pedidos",
+										":pedidoId"
+									],
+									"variable": [
+										{
+											"key": "pedidoId",
+											"value": "-97866106",
+											"description": "(Required) pedidoId"
+										}
+									]
+								}
+							},
+							"status": "Forbidden",
+							"code": 403,
+							"_postman_previewlanguage": "text",
+							"header": [
+								{
+									"key": "Content-Type",
+									"value": "text/plain"
+								}
+							],
+							"cookie": [],
+							"body": ""
+						}
+					]
+				}
+			]
+		}
+	],
+	"variable": [
+		{
+			"key": "baseUrl",
+			"value": "//localhost:8080",
+			"type": "string"
+		}
+	]
+}
